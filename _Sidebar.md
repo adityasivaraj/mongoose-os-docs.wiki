@@ -1,4 +1,4 @@
-## - [Mongoose-os git](https://github.com/cesanta/mongoose-os)
+## - [Mongoose-os git](mongoose-os-git.md)
 ## CCM
  ### - [User guide](ccm-intro.md)
  ### - [Licensing](ccm-licensing.md)
