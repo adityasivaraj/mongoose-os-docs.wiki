@@ -21,5 +21,5 @@
  ### - [API Reference](api)
  ### - [HOWTOs](howtos)
 ## uart-gateway
- ### - [User guide](intro.md)
+ ### - [User guide](uart-intro.md)
  
