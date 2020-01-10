@@ -33,7 +33,7 @@ ws.on('message', msg => console.log('Got message:', msg.toString()));
 
 To see your mDash API tokens, login to mDash and click on "Keys" tab:
 
-![mDash API key](images/key1.png)
+![mDash API key](https://github.com/cesanta/mongoose-os-docs/blob/master/mdash/images/key1.png)
 
 ## How to send a notification from your device
 
