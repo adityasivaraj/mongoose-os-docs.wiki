@@ -5,7 +5,7 @@
 **Step 2.** Login to the https://dash.mongoose-os.com/, register a new device.
 Left Click on a "Token" link  to copy it to the clipboard.
 
-![](dash8.png)
+![](https://github.com/cesanta/mongoose-os-docs/blob/master/mdash/dash8.png)
 
 **Step 3.** Configure device:
 
